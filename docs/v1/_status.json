@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-30T02:39:51.696Z",
+  "ranAt": "2026-12-01T09:53:25.248Z",
   "molitKeyLen": 98,
   "molitKeyForm": "encoding",
   "kakaoKeyLen": 32,
@@ -8,50 +8,50 @@
     {
       "code": "11110",
       "sigungu": "종로구",
-      "complexesFound": 87,
-      "withCoords": 87,
+      "complexesFound": 84,
+      "withCoords": 84,
       "monthsFailed": 0
     },
     {
       "code": "11140",
       "sigungu": "중구",
-      "complexesFound": 89,
-      "withCoords": 89,
+      "complexesFound": 87,
+      "withCoords": 87,
       "monthsFailed": 0
     },
     {
       "code": "11170",
       "sigungu": "용산구",
-      "complexesFound": 152,
-      "withCoords": 152,
+      "complexesFound": 148,
+      "withCoords": 148,
       "monthsFailed": 0
     },
     {
       "code": "11200",
       "sigungu": "성동구",
-      "complexesFound": 135,
-      "withCoords": 135,
+      "complexesFound": 130,
+      "withCoords": 130,
       "monthsFailed": 0
     },
     {
       "code": "11215",
       "sigungu": "광진구",
-      "complexesFound": 165,
-      "withCoords": 164,
+      "complexesFound": 161,
+      "withCoords": 160,
       "monthsFailed": 0
     },
     {
       "code": "11230",
       "sigungu": "동대문구",
-      "complexesFound": 240,
-      "withCoords": 239,
+      "complexesFound": 235,
+      "withCoords": 234,
       "monthsFailed": 0
     },
     {
       "code": "11260",
       "sigungu": "중랑구",
-      "complexesFound": 200,
-      "withCoords": 200,
+      "complexesFound": 196,
+      "withCoords": 196,
       "monthsFailed": 0
     },
     {
@@ -64,8 +64,8 @@
     {
       "code": "11305",
       "sigungu": "강북구",
-      "complexesFound": 92,
-      "withCoords": 92,
+      "complexesFound": 91,
+      "withCoords": 91,
       "monthsFailed": 0
     },
     {
@@ -78,108 +78,108 @@
     {
       "code": "11350",
       "sigungu": "노원구",
-      "complexesFound": 268,
-      "withCoords": 268,
+      "complexesFound": 266,
+      "withCoords": 266,
       "monthsFailed": 0
     },
     {
       "code": "11380",
       "sigungu": "은평구",
-      "complexesFound": 325,
-      "withCoords": 325,
+      "complexesFound": 323,
+      "withCoords": 323,
       "monthsFailed": 0
     },
     {
       "code": "11410",
       "sigungu": "서대문구",
-      "complexesFound": 199,
-      "withCoords": 199,
+      "complexesFound": 195,
+      "withCoords": 195,
       "monthsFailed": 0
     },
     {
       "code": "11440",
       "sigungu": "마포구",
-      "complexesFound": 239,
-      "withCoords": 239,
+      "complexesFound": 235,
+      "withCoords": 235,
       "monthsFailed": 0
     },
     {
       "code": "11470",
       "sigungu": "양천구",
-      "complexesFound": 314,
-      "withCoords": 314,
+      "complexesFound": 304,
+      "withCoords": 303,
       "monthsFailed": 0
     },
     {
       "code": "11500",
       "sigungu": "강서구",
-      "complexesFound": 428,
-      "withCoords": 428,
+      "complexesFound": 416,
+      "withCoords": 416,
       "monthsFailed": 0
     },
     {
       "code": "11530",
       "sigungu": "구로구",
-      "complexesFound": 301,
-      "withCoords": 300,
+      "complexesFound": 300,
+      "withCoords": 299,
       "monthsFailed": 0
     },
     {
       "code": "11545",
       "sigungu": "금천구",
-      "complexesFound": 97,
-      "withCoords": 97,
+      "complexesFound": 96,
+      "withCoords": 96,
       "monthsFailed": 0
     },
     {
       "code": "11560",
       "sigungu": "영등포구",
-      "complexesFound": 221,
-      "withCoords": 221,
+      "complexesFound": 220,
+      "withCoords": 220,
       "monthsFailed": 0
     },
     {
       "code": "11590",
       "sigungu": "동작구",
-      "complexesFound": 177,
-      "withCoords": 177,
+      "complexesFound": 174,
+      "withCoords": 174,
       "monthsFailed": 0
     },
     {
       "code": "11620",
       "sigungu": "관악구",
-      "complexesFound": 201,
-      "withCoords": 201,
+      "complexesFound": 202,
+      "withCoords": 202,
       "monthsFailed": 0
     },
     {
       "code": "11650",
       "sigungu": "서초구",
-      "complexesFound": 403,
-      "withCoords": 403,
+      "complexesFound": 384,
+      "withCoords": 384,
       "monthsFailed": 0
     },
     {
       "code": "11680",
       "sigungu": "강남구",
-      "complexesFound": 373,
-      "withCoords": 373,
+      "complexesFound": 365,
+      "withCoords": 365,
       "monthsFailed": 0
     },
     {
       "code": "11710",
       "sigungu": "송파구",
-      "complexesFound": 320,
-      "withCoords": 320,
+      "complexesFound": 312,
+      "withCoords": 312,
       "monthsFailed": 0
     },
     {
       "code": "11740",
       "sigungu": "강동구",
-      "complexesFound": 367,
-      "withCoords": 365,
+      "complexesFound": 359,
+      "withCoords": 357,
       "monthsFailed": 0
     }
   ],
-  "finishedAt": "2026-11-30T02:42:15.428Z"
+  "finishedAt": "2026-12-01T09:56:45.474Z"
 }
