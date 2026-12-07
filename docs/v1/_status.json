@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-06T02:17:00.301Z",
+  "ranAt": "2026-12-07T02:27:54.000Z",
   "molitKeyLen": 98,
   "molitKeyForm": "encoding",
   "kakaoKeyLen": 32,
@@ -15,8 +15,8 @@
     {
       "code": "11140",
       "sigungu": "중구",
-      "complexesFound": 87,
-      "withCoords": 87,
+      "complexesFound": 86,
+      "withCoords": 86,
       "monthsFailed": 0
     },
     {
@@ -181,5 +181,5 @@
       "monthsFailed": 0
     }
   ],
-  "finishedAt": "2026-12-06T02:19:25.890Z"
+  "finishedAt": "2026-12-07T02:30:57.499Z"
 }
