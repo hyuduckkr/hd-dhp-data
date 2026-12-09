@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-08T07:04:47.627Z",
+  "ranAt": "2026-12-09T05:37:43.986Z",
   "molitKeyLen": 98,
   "molitKeyForm": "encoding",
   "kakaoKeyLen": 32,
@@ -8,8 +8,8 @@
     {
       "code": "11110",
       "sigungu": "종로구",
-      "complexesFound": 85,
-      "withCoords": 85,
+      "complexesFound": 86,
+      "withCoords": 86,
       "monthsFailed": 0
     },
     {
@@ -36,15 +36,15 @@
     {
       "code": "11215",
       "sigungu": "광진구",
-      "complexesFound": 163,
-      "withCoords": 162,
+      "complexesFound": 164,
+      "withCoords": 163,
       "monthsFailed": 0
     },
     {
       "code": "11230",
       "sigungu": "동대문구",
-      "complexesFound": 238,
-      "withCoords": 237,
+      "complexesFound": 239,
+      "withCoords": 238,
       "monthsFailed": 0
     },
     {
@@ -64,8 +64,8 @@
     {
       "code": "11305",
       "sigungu": "강북구",
-      "complexesFound": 91,
-      "withCoords": 91,
+      "complexesFound": 92,
+      "withCoords": 92,
       "monthsFailed": 0
     },
     {
@@ -99,8 +99,8 @@
     {
       "code": "11440",
       "sigungu": "마포구",
-      "complexesFound": 236,
-      "withCoords": 236,
+      "complexesFound": 237,
+      "withCoords": 237,
       "monthsFailed": 0
     },
     {
@@ -113,8 +113,8 @@
     {
       "code": "11500",
       "sigungu": "강서구",
-      "complexesFound": 419,
-      "withCoords": 419,
+      "complexesFound": 422,
+      "withCoords": 422,
       "monthsFailed": 0
     },
     {
@@ -134,8 +134,8 @@
     {
       "code": "11560",
       "sigungu": "영등포구",
-      "complexesFound": 220,
-      "withCoords": 220,
+      "complexesFound": 221,
+      "withCoords": 221,
       "monthsFailed": 0
     },
     {
@@ -162,8 +162,8 @@
     {
       "code": "11680",
       "sigungu": "강남구",
-      "complexesFound": 369,
-      "withCoords": 369,
+      "complexesFound": 370,
+      "withCoords": 370,
       "monthsFailed": 0
     },
     {
@@ -181,5 +181,5 @@
       "monthsFailed": 0
     }
   ],
-  "finishedAt": "2026-12-08T07:07:06.614Z"
+  "finishedAt": "2026-12-09T05:40:54.686Z"
 }
