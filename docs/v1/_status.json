@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-16T09:29:08.920Z",
+  "ranAt": "2026-12-17T01:45:55.959Z",
   "molitKeyLen": 98,
   "molitKeyForm": "encoding",
   "kakaoKeyLen": 32,
@@ -29,8 +29,8 @@
     {
       "code": "11200",
       "sigungu": "성동구",
-      "complexesFound": 131,
-      "withCoords": 131,
+      "complexesFound": 132,
+      "withCoords": 132,
       "monthsFailed": 0
     },
     {
@@ -50,15 +50,15 @@
     {
       "code": "11260",
       "sigungu": "중랑구",
-      "complexesFound": 196,
-      "withCoords": 196,
+      "complexesFound": 194,
+      "withCoords": 194,
       "monthsFailed": 0
     },
     {
       "code": "11290",
       "sigungu": "성북구",
-      "complexesFound": 162,
-      "withCoords": 162,
+      "complexesFound": 161,
+      "withCoords": 161,
       "monthsFailed": 0
     },
     {
@@ -78,8 +78,8 @@
     {
       "code": "11350",
       "sigungu": "노원구",
-      "complexesFound": 266,
-      "withCoords": 266,
+      "complexesFound": 267,
+      "withCoords": 267,
       "monthsFailed": 0
     },
     {
@@ -99,8 +99,8 @@
     {
       "code": "11440",
       "sigungu": "마포구",
-      "complexesFound": 239,
-      "withCoords": 239,
+      "complexesFound": 238,
+      "withCoords": 238,
       "monthsFailed": 0
     },
     {
@@ -155,15 +155,15 @@
     {
       "code": "11650",
       "sigungu": "서초구",
-      "complexesFound": 386,
-      "withCoords": 386,
+      "complexesFound": 387,
+      "withCoords": 387,
       "monthsFailed": 0
     },
     {
       "code": "11680",
       "sigungu": "강남구",
-      "complexesFound": 369,
-      "withCoords": 369,
+      "complexesFound": 370,
+      "withCoords": 370,
       "monthsFailed": 0
     },
     {
@@ -181,5 +181,5 @@
       "monthsFailed": 0
     }
   ],
-  "finishedAt": "2026-12-16T09:30:56.523Z"
+  "finishedAt": "2026-12-17T01:47:56.525Z"
 }
