@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-19T00:22:53.720Z",
+  "ranAt": "2026-12-19T23:50:20.164Z",
   "molitKeyLen": 98,
   "molitKeyForm": "encoding",
   "kakaoKeyLen": 32,
@@ -57,8 +57,8 @@
     {
       "code": "11290",
       "sigungu": "성북구",
-      "complexesFound": 162,
-      "withCoords": 162,
+      "complexesFound": 161,
+      "withCoords": 161,
       "monthsFailed": 0
     },
     {
@@ -85,8 +85,8 @@
     {
       "code": "11380",
       "sigungu": "은평구",
-      "complexesFound": 331,
-      "withCoords": 331,
+      "complexesFound": 330,
+      "withCoords": 330,
       "monthsFailed": 0
     },
     {
@@ -106,8 +106,8 @@
     {
       "code": "11470",
       "sigungu": "양천구",
-      "complexesFound": 306,
-      "withCoords": 305,
+      "complexesFound": 307,
+      "withCoords": 306,
       "monthsFailed": 0
     },
     {
@@ -181,5 +181,5 @@
       "monthsFailed": 0
     }
   ],
-  "finishedAt": "2026-12-19T00:24:57.649Z"
+  "finishedAt": "2026-12-19T23:52:00.203Z"
 }
