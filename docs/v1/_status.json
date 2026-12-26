@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-25T01:14:45.679Z",
+  "ranAt": "2026-12-26T01:04:50.110Z",
   "molitKeyLen": 98,
   "molitKeyForm": "encoding",
   "kakaoKeyLen": 32,
@@ -43,8 +43,8 @@
     {
       "code": "11230",
       "sigungu": "동대문구",
-      "complexesFound": 243,
-      "withCoords": 240,
+      "complexesFound": 244,
+      "withCoords": 241,
       "monthsFailed": 0
     },
     {
@@ -162,8 +162,8 @@
     {
       "code": "11680",
       "sigungu": "강남구",
-      "complexesFound": 372,
-      "withCoords": 372,
+      "complexesFound": 371,
+      "withCoords": 371,
       "monthsFailed": 0
     },
     {
@@ -181,5 +181,5 @@
       "monthsFailed": 0
     }
   ],
-  "finishedAt": "2026-12-25T01:16:46.141Z"
+  "finishedAt": "2026-12-26T01:06:50.393Z"
 }
