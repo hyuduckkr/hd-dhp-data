@@ -1,5 +1,5 @@
 {
-  "ranAt": "2027-01-01T01:52:21.139Z",
+  "ranAt": "2027-01-02T01:56:38.111Z",
   "molitKeyLen": 98,
   "molitKeyForm": "encoding",
   "kakaoKeyLen": 32,
@@ -127,8 +127,8 @@
     {
       "code": "11545",
       "sigungu": "금천구",
-      "complexesFound": 98,
-      "withCoords": 98,
+      "complexesFound": 97,
+      "withCoords": 97,
       "monthsFailed": 0
     },
     {
@@ -155,8 +155,8 @@
     {
       "code": "11650",
       "sigungu": "서초구",
-      "complexesFound": 383,
-      "withCoords": 383,
+      "complexesFound": 382,
+      "withCoords": 382,
       "monthsFailed": 0
     },
     {
@@ -181,5 +181,5 @@
       "monthsFailed": 0
     }
   ],
-  "finishedAt": "2027-01-01T01:54:02.959Z"
+  "finishedAt": "2027-01-02T01:58:25.920Z"
 }
